@@ -3,7 +3,6 @@
   "type": "typo3-cms-extension",
   "description": "Flush page and subpages cache recursively from context menu.",
   "license": "GPL-2.0-or-later",
-  "version": "1.0.0",
   "authors": [
     {
       "name": "Mehdi Guermazi",
@@ -11,6 +10,9 @@
       "role": "Developer"
     }
   ],
+  "replace": {
+    "typo3-ter/w3c_treecacheflush": "self.version"
+  },
   "require": {
     "typo3/cms-core": "^13.0"
   },
