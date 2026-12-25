@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fr" datatype="plaintext" original="EXT:w3c_treecacheflush/Resources/Private/Language/locallang.xlf" date="2026-12-25T00:00:00Z" product-name="w3c_treecacheflush">
+        <header/>
+        <body>
+            <trans-unit id="contextMenu.label" approved="yes">
+                <source>Clear cache for this page and its subpages</source>
+                <target>Effacer le cache de cette page et de ses sous-pages</target>
+            </trans-unit>
+            <trans-unit id="success.title" approved="yes">
+                <source>Cache cleared</source>
+                <target>Cache effacé</target>
+            </trans-unit>
+            <trans-unit id="success.page" approved="yes">
+                <source>The cache of "%1$s" has been cleared. It has no subpages you can access.</source>
+                <target>Le cache de « %1$s » a été effacé. Cette page n'a pas de sous-page accessible.</target>
+            </trans-unit>
+            <trans-unit id="success.oneSubpage" approved="yes">
+                <source>The cache of "%1$s" and 1 subpage has been cleared.</source>
+                <target>Le cache de « %1$s » et de 1 sous-page a été effacé.</target>
+            </trans-unit>
+            <trans-unit id="success.subpages" approved="yes">
+                <source>The cache of "%1$s" and %2$d subpages has been cleared.</source>
+                <target>Le cache de « %1$s » et de %2$d sous-pages a été effacé.</target>
+            </trans-unit>
+            <trans-unit id="error.title" approved="yes">
+                <source>Cache not cleared</source>
+                <target>Cache non effacé</target>
+            </trans-unit>
+            <trans-unit id="error.notAllowed" approved="yes">
+                <source>You are not allowed to clear the page cache.</source>
+                <target>Vous n'avez pas le droit d'effacer le cache des pages.</target>
+            </trans-unit>
+            <trans-unit id="error.pageNotAccessible" approved="yes">
+                <source>This page does not exist or you do not have access to it.</source>
+                <target>Cette page n'existe pas ou vous n'y avez pas accès.</target>
+            </trans-unit>
+            <trans-unit id="error.request" approved="yes">
+                <source>The server did not answer correctly. The cache may be only partly cleared: please try again.</source>
+                <target>Le serveur n'a pas répondu correctement. Le cache n'est peut-être effacé qu'en partie : réessayez.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

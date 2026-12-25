@@ -1,15 +1,35 @@
-<?xml version="1.0" encoding="utf-8"?>
-<xliff version="1.0">
-  <file source-language="en" datatype="plaintext" original="messages" date="2025-08-10T00:00:00Z">
-    <body>
-      <trans-unit id="w3c_treecacheflush.cache_cleared_successfully">
-        <source>Cache cleared successfully</source>
-        <target>Cache cleared successfully</target>
-      </trans-unit>
-      <trans-unit id="w3c_treecacheflush.cache_clear_failed">
-        <source>Failed to clear cache</source>
-        <target>Failed to clear cache</target>
-      </trans-unit>
-    </body>
-  </file>
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:w3c_treecacheflush/Resources/Private/Language/locallang.xlf" date="2026-12-25T00:00:00Z" product-name="w3c_treecacheflush">
+        <header/>
+        <body>
+            <trans-unit id="contextMenu.label">
+                <source>Clear cache for this page and its subpages</source>
+            </trans-unit>
+            <trans-unit id="success.title">
+                <source>Cache cleared</source>
+            </trans-unit>
+            <trans-unit id="success.page">
+                <source>The cache of "%1$s" has been cleared. It has no subpages you can access.</source>
+            </trans-unit>
+            <trans-unit id="success.oneSubpage">
+                <source>The cache of "%1$s" and 1 subpage has been cleared.</source>
+            </trans-unit>
+            <trans-unit id="success.subpages">
+                <source>The cache of "%1$s" and %2$d subpages has been cleared.</source>
+            </trans-unit>
+            <trans-unit id="error.title">
+                <source>Cache not cleared</source>
+            </trans-unit>
+            <trans-unit id="error.notAllowed">
+                <source>You are not allowed to clear the page cache.</source>
+            </trans-unit>
+            <trans-unit id="error.pageNotAccessible">
+                <source>This page does not exist or you do not have access to it.</source>
+            </trans-unit>
+            <trans-unit id="error.request">
+                <source>The server did not answer correctly. The cache may be only partly cleared: please try again.</source>
+            </trans-unit>
+        </body>
+    </file>
 </xliff>

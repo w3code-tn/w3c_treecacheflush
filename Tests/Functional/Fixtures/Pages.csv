@@ -1,0 +1,20 @@
+"pages"
+,"uid","pid","title","doktype","is_siteroot","slug","hidden","deleted","starttime","sys_language_uid","l10n_parent","perms_userid","perms_groupid","perms_user","perms_group"
+,1,0,"Root",1,1,"/",0,0,0,0,0,1,1,31,27
+,2,1,"News",1,0,"/news",0,0,0,0,0,1,1,31,27
+,3,2,"Archive",1,0,"/news/archive",0,0,0,0,0,1,1,31,27
+,4,1,"Hidden",1,0,"/hidden",1,0,0,0,0,1,1,31,27
+,5,4,"Visible below hidden",1,0,"/hidden/visible",0,0,0,0,0,1,1,31,27
+,6,1,"Scheduled",1,0,"/scheduled",0,0,4000000000,0,0,1,1,31,27
+,7,1,"Deleted",1,0,"/deleted",0,1,0,0,0,1,1,31,27
+,8,1,"Admins only",1,0,"/admins",0,0,0,0,0,1,0,31,0
+,9,8,"Below admins only",1,0,"/admins/below",0,0,0,0,0,1,1,31,27
+,10,1,"Actualités",1,0,"/actualites",0,0,0,1,2,1,1,31,27
+,11,0,"Other site",1,1,"/",0,0,0,0,0,1,1,31,27
+"be_groups"
+,"uid","pid","title","db_mountpoints","tables_select","tables_modify","TSconfig"
+,1,0,"Editors","1","pages","pages","options.clearCache.pages = 1"
+"be_users"
+,"uid","pid","username","password","admin","usergroup","options"
+,1,0,"admin","x",1,"",0
+,2,0,"editor","x",0,"1",3

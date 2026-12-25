@@ -1,30 +1,67 @@
 {
-  "name": "w3code/w3c_treecacheflush",
-  "type": "typo3-cms-extension",
-  "description": "Flush page and subpages cache recursively from context menu.",
-  "homepage": "https://www.w3code.tn/",
-  "license": "GPL-2.0-or-later",
-  "authors": [
-    {
-      "name": "Mehdi Guermazi",
-      "email": "mehdi.guermazi@w3code.tn",
-      "role": "Developer"
+    "name": "w3code/w3c_treecacheflush",
+    "type": "typo3-cms-extension",
+    "description": "Flush page and subpages cache recursively from context menu.",
+    "homepage": "https://www.w3code.tn/",
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "backend",
+        "cache",
+        "page tree"
+    ],
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Mehdi Guermazi",
+            "email": "mehdi.guermazi@w3code.tn",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">= 8.2 < 8.5",
+        "typo3/cms-backend": "^13.4 || ^14.3",
+        "typo3/cms-core": "^13.4 || ^14.3"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.86.0",
+        "typo3/testing-framework": "^9.2"
+    },
+    "replace": {
+        "typo3-ter/w3c_treecacheflush": "self.version"
+    },
+    "autoload": {
+        "psr-4": {
+            "W3code\\W3cTreecacheflush\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "W3code\\W3cTreecacheflush\\Tests\\": "Tests/"
+        }
+    },
+    "config": {
+        "vendor-dir": ".Build/vendor",
+        "bin-dir": ".Build/bin",
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "php:cs": "php-cs-fixer fix --config=Build/php-cs-fixer.php -v --dry-run --using-cache no --diff",
+        "php:fix": "php-cs-fixer fix --config=Build/php-cs-fixer.php",
+        "test": "phpunit -c Build/phpunit/FunctionalTests.xml"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "w3c_treecacheflush",
+            "version": "14.0.0",
+            "Package": {
+                "providesPackages": {}
+            },
+            "web-dir": ".Build/Web"
+        }
     }
-  ],
-  "replace": {
-    "typo3-ter/w3c_treecacheflush": "self.version"
-  },
-  "require": {
-    "typo3/cms-core": "^13.0"
-  },
-  "autoload": {
-    "psr-4": {
-      "W3code\\W3cTreecacheflush\\": "Classes/"
-    }
-  },
-  "extra": {
-    "typo3/cms": {
-      "extension-key": "w3c_treecacheflush"
-    }
-  }
 }
