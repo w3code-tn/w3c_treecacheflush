@@ -2,6 +2,7 @@
   "name": "w3code/w3c_treecacheflush",
   "type": "typo3-cms-extension",
   "description": "Flush page and subpages cache recursively from context menu.",
+  "homepage": "https://www.w3code.tn/",
   "license": "GPL-2.0-or-later",
   "authors": [
     {
