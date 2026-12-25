@@ -32,13 +32,19 @@ Extension TYPO3 permettant de vider le cache d'une page et de ses enfants de man
 
 ### Support
 
-Pour toute question, ouvrez une issue sur [GitHub](https://github.com/w3-mguermazi/w3c_treecacheflush/issues).
+Pour toute question, ouvrez une issue sur [GitHub](https://github.com/w3code-tn/w3c_treecacheflush/issues).
 
 ---
 
 ### Licence
 
 Cette extension est sous licence GNU GPL v2 ou ultérieure.
+
+---
+
+### Auteur
+
+Développé par [W3code](https://www.w3code.tn/), agence TYPO3 à Tunis et à Québec.
 
 ---
 
@@ -74,10 +80,16 @@ TYPO3 extension to flush the cache of a page and its child pages recursively via
 
 ### Support
 
-For questions, please open an issue on [GitHub](https://github.com/w3-mguermazi/w3c_treecacheflush/issues).
+For questions, please open an issue on [GitHub](https://github.com/w3code-tn/w3c_treecacheflush/issues).
 
 ---
 
 ### License
 
 This extension is licensed under GNU GPL v2 or later.
+
+---
+
+### Author
+
+Developed by [W3code](https://www.w3code.tn/en/), a TYPO3 agency in Tunis and Quebec City.
