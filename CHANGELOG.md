@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ---
 
-## [14.0.0] - Unreleased
+## [14.0.0] - 2026-12-25
 
 ### Added
 - **TYPO3 14 compatibility** The same version supports TYPO3 13.4 and 14.3.
